@@ -35,13 +35,12 @@ The dataset includes:
 ## 📸 Dashboard Screenshots
 
 ### 📊 Overall Dashboard
+<img width="1200" height="642" alt="{43EC083C-9716-492E-98F0-EF8BF0182034}" src="https://github.com/user-attachments/assets/abeb1917-5bdd-40ed-a6a8-8b2c82a76ba9" />
 
-![Dashboard][(https://github.com/Ayushi08gupta/Power-BI/blob/main/pizza-details/Images/dashboard1.png)]
 
 ### 📈 Sales Insights
 
-![Sales][(https://github.com/Ayushi08gupta/Power-BI/blob/main/pizza-details/Images/dashboard2.png)]
-### 🍕 Category Analysis
+<img width="1200" height="642" alt="{A41702B9-CC86-4CFF-8598-8E768878BDF4}" src="https://github.com/user-attachments/assets/d49f435e-4a97-4626-9812-699a78e3ea3d" />
 
 
 ## 🛠️ Tools & Technologies Used
