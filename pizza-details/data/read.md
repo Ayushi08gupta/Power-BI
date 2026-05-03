@@ -36,17 +36,13 @@ The dataset includes:
 
 ### 📊 Overall Dashboard
 
-![Dashboard](images/dashboard.png)
+![Dashboard][(https://github.com/Ayushi08gupta/Power-BI/blob/main/pizza-details/Images/dashboard1.png)]
 
 ### 📈 Sales Insights
 
-![Sales](images/sales.png)
-
+![Sales][(https://github.com/Ayushi08gupta/Power-BI/blob/main/pizza-details/Images/dashboard2.png)]
 ### 🍕 Category Analysis
 
-![Category](images/category.png)
-
----
 
 ## 🛠️ Tools & Technologies Used
 
@@ -71,35 +67,9 @@ The dataset includes:
 2. Open it in **Power BI Desktop**
 3. Interact with filters and visuals
 
----
-
-## 📁 Project Structure
-
-```
-Pizza-Order-Dashboard/
-│── images/
-│   ├── dashboard.png
-│   ├── sales.png
-│   └── category.png
-│── PizzaDashboard.pbix
-│── README.md
-```
 
 ---
 
-## 🎯 Future Improvements
-
-* Add customer segmentation
-* Predictive sales analysis
-* Real-time dashboard integration
-
----
-
-## 👩‍💻 Author
-
-**Ayushi Gupta**
-
----
 
 ## ⭐ If you like this project
 
